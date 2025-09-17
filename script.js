@@ -2,8 +2,7 @@ class NotesGPT {
     constructor() {
         this.uploadedFiles = [];
         this.chatMessages = [];
-        this.apiKey = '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';
-        this.imageApiKey = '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';
+        this.apiKey = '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';
         this.apiEndpoint = 'https://openrouter.ai/api/v1/chat/completions';
         this.initializeElements();
         this.bindEvents();
